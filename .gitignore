@@ -1,0 +1,9 @@
+
+.vs/
+bin/
+obj/
+
+
+Generate-Invoice-Service/.vs/
+Generate-Invoice-Service/bin/
+Generate-Invoice-Service/obj/
